@@ -73,6 +73,7 @@
 		layout: false,
 		hideInMenu: true,
 	},
+	
 	{
 		path: '/',
 	},
@@ -87,6 +88,21 @@
 		layout: false,
 	},
 	{
+  path: '/guess-number',
+  name: 'Bài 1 - Guess Number',
+  component: './guess-number',
+},
+
+{
+  path: '/todolist',
+  name: 'Todo List',
+  component: './todolist',
+},
+
+	{
 		component: './exception/404',
 	},
+	
+  
 ];
+
