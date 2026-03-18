@@ -89,7 +89,7 @@
 	},
 	{
   path: '/guess-number',
-  name: 'Bài 1 - Guess Number',
+  name: ' Guess Number',
   component: './guess-number',
 },
 
@@ -97,6 +97,45 @@
   path: '/todolist',
   name: 'Todo List',
   component: './todolist',
+},
+{
+  path: '/oan-tu-ti',
+  name: 'Oẳn Tù Tì',
+  component: './OanTuTi',
+},
+{
+  path: '/question-bank',
+  name: 'Ngân hàng câu hỏi',
+  component: './QuestionBank',
+},
+{
+  path: '/employees',
+  name: 'Nhân viên',
+  component: './employees',
+},
+
+{
+  path: '/services',
+  name: 'Dịch vụ',
+  component: './services',
+},
+
+{
+  path: '/appointments',
+  name: 'Lịch hẹn',
+  component: './appointments',
+},
+
+{
+  path: '/reviews',
+  name: 'Đánh giá',
+  component: './reviews',
+},
+
+{
+  path: '/reports',
+  name: 'Thống kê',
+  component: './reports',
 },
 
 	{
